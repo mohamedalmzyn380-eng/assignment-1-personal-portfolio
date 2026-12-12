@@ -1,0 +1,78 @@
+div{
+background-color: rgb(0, 73, 128);
+color: white;
+text-align: center;
+margin: bottom 20px;
+padding: 40px;
+border-radius: 15px;
+
+
+
+}
+nav a{
+    background-color:white;
+    color: black;
+    display: inline-block;
+text-emphasis: none;
+padding: 10px   15px;
+border-radius: 20px;
+margin: 5px;
+}
+
+#about{
+background-color:white ;
+padding: 25px;
+border-radius: 15px;
+margin: 20px;
+}
+
+#about h2{
+    color:red;
+    padding-bottom: 13px;
+    padding: 25;
+    margin-bottom: 20px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+}
+
+.about-content img {
+    width: 125px;
+    height: 125px;
+    min-width: 125px;
+    max-width: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    
+}
+
+.about-text p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.hhh {
+    color: black;
+    font-weight: bold;
+}
+
+#skills {
+background-color: white;
+padding: 25px;
+border-radius: 15px;
+margin-bottom: 20px;
+
+}
+
+#skills h3 {
+    color: blue;
+}
+
+
+
+
